@@ -1,0 +1,2162 @@
+{
+    ".js": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 8
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 28
+        },
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 359
+        }
+    ],
+    ".jsx": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 8
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 28
+        },
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 359
+        }
+    ],
+    ".ts": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 8
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 28
+        },
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 359
+        }
+    ],
+    ".tsx": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 8
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 28
+        },
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 359
+        }
+    ],
+    ".py": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 8
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 26
+        }
+    ],
+    "...": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 12
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 12
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 13
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 13
+        }
+    ],
+    "t\\(\\s*": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 12
+        }
+    ],
+    "\\s*\\)": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 12
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 13
+        }
+    ],
+    "t\\(\\s*\\": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 13
+        }
+    ],
+    "]([^": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 14
+        }
+    ],
+    "]+?)[": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 14
+        }
+    ],
+    "التحقق إذا كان السطر تعليق": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 24
+        }
+    ],
+    "//": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 29
+        }
+    ],
+    "/*": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 29
+        }
+    ],
+    "utf-8": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 36
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 71
+        },
+        {
+            "file": ".\\app\\config.py",
+            "line": 100
+        },
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 45
+        },
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 81
+        },
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 37
+        }
+    ],
+    "[a-z_]+": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 48
+        }
+    ],
+    "translations.json": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 71
+        }
+    ],
+    "✅ تم استخراج النصوص بنجاح إلى translations.json": [
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 74
+        },
+        {
+            "file": ".\\extract_tarad.py",
+            "line": 74
+        }
+    ],
+    "بيئات التطبيق": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 10
+        }
+    ],
+    "127.0.0.1": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 20
+        }
+    ],
+    "CHANGE_THIS_SECRET": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 31
+        }
+    ],
+    "HS256": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 32
+        }
+    ],
+    "admin@example.com": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 40
+        },
+        {
+            "file": ".\\app\\main.py",
+            "line": 79
+        },
+        {
+            "file": ".\\app\\services\\utils\\resources_manager.py",
+            "line": 41
+        }
+    ],
+    "admin123": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 41
+        }
+    ],
+    "redis://localhost:6379/0": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 44
+        }
+    ],
+    "INFO": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 49
+        },
+        {
+            "file": ".\\app\\config.py",
+            "line": 51
+        }
+    ],
+    "WARNING": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 50
+        }
+    ],
+    "DEBUG": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 52
+        },
+        {
+            "file": ".\\app\\config.py",
+            "line": 53
+        }
+    ],
+    "./logs": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 54
+        }
+    ],
+    "%d-%m-%Y %H:%M:%S": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 57
+        }
+    ],
+    "password,secret,token,api_key,key,ssn": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 58
+        }
+    ],
+    "Judicial Dashboard": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 62
+        }
+    ],
+    "../frontend/app": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 63
+        }
+    ],
+    "URL جاهز للاتصال بقاعدة البيانات AsyncPG": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 70
+        }
+    ],
+    "postgresql+asyncpg://{self.POSTGRES_USER}:": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 72
+        }
+    ],
+    "{self.POSTGRES_PASSWORD}@{self.POSTGRES_HOST}:": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 73
+        }
+    ],
+    "{self.POSTGRES_PORT}/{self.POSTGRES_DB}": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 74
+        }
+    ],
+    "تفعيل وضع التطوير تلقائيًا حسب البيئة": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 79
+        }
+    ],
+    "مدة انتهاء صلاحية الـ JWT": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 84
+        }
+    ],
+    "مدة قفل الحساب بعد تجاوز المحاولات المسموحة": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 89
+        }
+    ],
+    "إنشاء كائن Redis Async جاهز للاستخدام": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 94
+        }
+    ],
+    ".env": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 99
+        }
+    ],
+    "تحميل Settings مرة واحدة فقط لتقليل الاستدعاءات المتكررة": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 108
+        }
+    ],
+    "نسخة Async للوصول إلى الإعدادات في FastAPI": [
+        {
+            "file": ".\\app\\config.py",
+            "line": 113
+        }
+    ],
+    "psycopg2": [
+        {
+            "file": ".\\app\\database.py",
+            "line": 12
+        }
+    ],
+    "Async SQLAlchemy Engine and Session configured successfully": [
+        {
+            "file": ".\\app\\database.py",
+            "line": 35
+        }
+    ],
+    "Backend Dashboard API": [
+        {
+            "file": ".\\app\\main.py",
+            "line": 23
+        }
+    ],
+    "http://localhost": [
+        {
+            "file": ".\\app\\main.py",
+            "line": 25
+        }
+    ],
+    "http://localhost:3000": [
+        {
+            "file": ".\\app\\main.py",
+            "line": 26
+        }
+    ],
+    "http://127.0.0.1:3000": [
+        {
+            "file": ".\\app\\main.py",
+            "line": 27
+        }
+    ],
+    "Database tables created successfully": [
+        {
+            "file": ".\\app\\main.py",
+            "line": 58
+        }
+    ],
+    "DB initialization failed: {e}": [
+        {
+            "file": ".\\app\\main.py",
+            "line": 60
+        }
+    ],
+    "Application startup completed successfully": [
+        {
+            "file": ".\\app\\main.py",
+            "line": 98
+        }
+    ],
+    "Application shutdown complete": [
+        {
+            "file": ".\\app\\main.py",
+            "line": 104
+        }
+    ],
+    "[%(levelname)s] %(message)s": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 17
+        }
+    ],
+    "مزامنة الجداول مع الصلاحيات للمجموعتين الرئيسيتين.": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 22
+        }
+    ],
+    "📌 تم إنشاء صلاحيات ADMIN (CRUD) للجدول: {table_name}": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 49
+        }
+    ],
+    "✅ ربط جدول {table_name} بمجموعة groups_admin": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 54
+        }
+    ],
+    "📌 تم إنشاء صلاحيات USER (Read-Only) للجدول: {table_name}": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 75
+        }
+    ],
+    "✅ ربط جدول {table_name} بمجموعة groups_users": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 80
+        }
+    ],
+    "🔧 تم إنشاء مجموعة groups_admin": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 100
+        }
+    ],
+    "🔧 تم إنشاء مجموعة groups_users": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 108
+        }
+    ],
+    "superuser@example.com": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 119
+        }
+    ],
+    "👑 تم إنشاء Superuser وربطه بـ groups_admin": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 126
+        }
+    ],
+    "initial_data/groups.json": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 129
+        }
+    ],
+    "🆕 تم إنشاء مجموعة إضافية: {g[": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 144
+        }
+    ],
+    "]}": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 144
+        },
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 159
+        },
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 164
+        }
+    ],
+    "📌 تم إنشاء صلاحيات مخصصة للجدول: {ar[": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 159
+        }
+    ],
+    "✅ ربط جدول {ar[": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 164
+        }
+    ],
+    "]} بمجموعة {g[": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 164
+        }
+    ],
+    "يعمل تلقائيًا عند بداية أي Session جديدة.": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 170
+        }
+    ],
+    "⚠️ فشل مزامنة الصلاحيات: {e}": [
+        {
+            "file": ".\\app\\initial_data\\init_groups.py",
+            "line": 174
+        }
+    ],
+    "groups.id": [
+        {
+            "file": ".\\app\\models\\group.py",
+            "line": 10
+        },
+        {
+            "file": ".\\app\\models\\user.py",
+            "line": 18
+        }
+    ],
+    "resources.id": [
+        {
+            "file": ".\\app\\models\\group.py",
+            "line": 11
+        },
+        {
+            "file": ".\\app\\models\\resource.py",
+            "line": 15
+        }
+    ],
+    "Resource": [
+        {
+            "file": ".\\app\\models\\group.py",
+            "line": 25
+        },
+        {
+            "file": ".\\app\\models\\resource.py",
+            "line": 22
+        }
+    ],
+    "User": [
+        {
+            "file": ".\\app\\models\\group.py",
+            "line": 29
+        }
+    ],
+    "<Group(id={self.id}, name=": [
+        {
+            "file": ".\\app\\models\\group.py",
+            "line": 32
+        }
+    ],
+    ")>": [
+        {
+            "file": ".\\app\\models\\group.py",
+            "line": 32
+        },
+        {
+            "file": ".\\app\\models\\resource.py",
+            "line": 29
+        }
+    ],
+    "<Resource(id={self.id}, name=": [
+        {
+            "file": ".\\app\\models\\resource.py",
+            "line": 29
+        }
+    ],
+    ", types=": [
+        {
+            "file": ".\\app\\models\\resource.py",
+            "line": 29
+        }
+    ],
+    "users.id": [
+        {
+            "file": ".\\app\\models\\user.py",
+            "line": 17
+        }
+    ],
+    "Group": [
+        {
+            "file": ".\\app\\models\\user.py",
+            "line": 40
+        }
+    ],
+    "<User(id={self.id}, full_name=": [
+        {
+            "file": ".\\app\\models\\user.py",
+            "line": 43
+        }
+    ],
+    ", email=": [
+        {
+            "file": ".\\app\\models\\user.py",
+            "line": 43
+        }
+    ],
+    ", language=": [
+        {
+            "file": ".\\app\\models\\user.py",
+            "line": 43
+        }
+    ],
+    ", is_active={self.is_active}, is_superuser={self.is_superuser})>": [
+        {
+            "file": ".\\app\\models\\user.py",
+            "line": 43
+        }
+    ],
+    "/auth": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 24
+        }
+    ],
+    "/token\", summary=\"Authenticate user and return JWT token": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 26
+        }
+    ],
+    "/token": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 26
+        }
+    ],
+    "Authenticate user and return JWT token": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 26
+        }
+    ],
+    "Invalid email or password": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 37
+        }
+    ],
+    "WWW-Authenticate": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 38
+        },
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 99
+        }
+    ],
+    "Bearer": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 38
+        },
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 99
+        }
+    ],
+    "=== EXCEPTION in /auth/token ===": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 53
+        },
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 53
+        }
+    ],
+    "/auth/reset-password\", summary=\"Reset a user's password (superuser)": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 57
+        }
+    ],
+    "/auth/reset-password": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 57
+        }
+    ],
+    "Reset a user": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 57
+        },
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 153
+        }
+    ],
+    "SELECT * FROM users WHERE id=:id": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 68
+        }
+    ],
+    "User not found": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 72
+        },
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 57
+        },
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 67
+        },
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 78
+        },
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 91
+        }
+    ],
+    "Password reset for user {user.id}": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 75
+        }
+    ],
+    "/current-user\", summary=\"Get current user info": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 77
+        }
+    ],
+    "/current-user": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 77
+        }
+    ],
+    "Get current user info": [
+        {
+            "file": ".\\app\\routers\\auth_router.py",
+            "line": 77
+        }
+    ],
+    "/dashboard": [
+        {
+            "file": ".\\app\\routers\\dashboard.py",
+            "line": 9
+        },
+        {
+            "file": ".\\app\\routers\\dashboard.py",
+            "line": 9
+        },
+        {
+            "file": ".\\app\\services\\utils\\resources_manager.py",
+            "line": 74
+        }
+    ],
+    "Dashboard Page": [
+        {
+            "file": ".\\app\\routers\\dashboard.py",
+            "line": 10
+        }
+    ],
+    "Dashboard Content": [
+        {
+            "file": ".\\app\\routers\\dashboard.py",
+            "line": 12
+        }
+    ],
+    "/dashboard/export": [
+        {
+            "file": ".\\app\\routers\\dashboard.py",
+            "line": 14
+        },
+        {
+            "file": ".\\app\\routers\\dashboard.py",
+            "line": 14
+        }
+    ],
+    "Export Button": [
+        {
+            "file": ".\\app\\routers\\dashboard.py",
+            "line": 15
+        }
+    ],
+    "Data Exported": [
+        {
+            "file": ".\\app\\routers\\dashboard.py",
+            "line": 17
+        }
+    ],
+    "/groups": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 11
+        }
+    ],
+    "Groups": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 11
+        }
+    ],
+    "Number of items to skip": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 16
+        }
+    ],
+    "Number of items to return": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 17
+        }
+    ],
+    "Search in name or description": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 18
+        }
+    ],
+    "Filter by resource ID": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 19
+        }
+    ],
+    "Filter by user ID": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 20
+        }
+    ],
+    "Field to sort by": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 21
+        }
+    ],
+    "^(asc|desc)$": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 22
+        },
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 28
+        }
+    ],
+    "Sort order: asc or desc": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 22
+        }
+    ],
+    "/{group_id}": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 32
+        },
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 53
+        },
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 66
+        }
+    ],
+    "Group not found": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 40
+        },
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 62
+        },
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 74
+        }
+    ],
+    "Group deleted successfully": [
+        {
+            "file": ".\\app\\routers\\group.py",
+            "line": 76
+        }
+    ],
+    "/settings": [
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 17
+        }
+    ],
+    "Settings": [
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 17
+        }
+    ],
+    "Search key/value/description": [
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 24
+        }
+    ],
+    "Filter by key": [
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 25
+        }
+    ],
+    "Filter by type": [
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 26
+        }
+    ],
+    "/{setting_id}": [
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 39
+        },
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 62
+        },
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 76
+        }
+    ],
+    "Setting not found": [
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 47
+        },
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 71
+        },
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 84
+        }
+    ],
+    "Setting deleted successfully": [
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 86
+        }
+    ],
+    "/bulk_upsert": [
+        {
+            "file": ".\\app\\routers\\setting.py",
+            "line": 90
+        }
+    ],
+    "/users": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 18
+        }
+    ],
+    "Users-ERP": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 19
+        }
+    ],
+    "User created by {current_user.id}: {user.id}": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 34
+        }
+    ],
+    "/{user_id}": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 53
+        },
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 53
+        },
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 62
+        },
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 62
+        },
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 74
+        }
+    ],
+    "User updated by {current_user.id}: {user.id}": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 69
+        }
+    ],
+    "User deleted by {current_user.id}: {user.id}": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 80
+        }
+    ],
+    "/{user_id}/change-password": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 85
+        }
+    ],
+    "Not enough permissions": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 94
+        }
+    ],
+    "Account locked until {user.locked_until}": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 97
+        }
+    ],
+    "New password cannot be the same as the old one": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 100
+        }
+    ],
+    "Password changed for user {user.id} by {current_user.id}": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 108
+        }
+    ],
+    "User account locked: {user.id}": [
+        {
+            "file": ".\\app\\routers\\user.py",
+            "line": 115
+        }
+    ],
+    "Unique key of the setting": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 8
+        },
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 41
+        }
+    ],
+    "Value of the setting": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 9
+        },
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 42
+        }
+    ],
+    "Data type of the setting, e.g., string, int, bool": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 10
+        }
+    ],
+    "Optional description of the setting": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 11
+        }
+    ],
+    "New value for the setting": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 21
+        }
+    ],
+    "New type if updating": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 22
+        }
+    ],
+    "New description if updating": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 23
+        }
+    ],
+    "Unique ID of the setting in DB": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 28
+        }
+    ],
+    "Data type": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 43
+        }
+    ],
+    "Optional description": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 44
+        }
+    ],
+    "List of settings to insert or update": [
+        {
+            "file": ".\\app\\schemas\\setting.py",
+            "line": 48
+        }
+    ],
+    "[^A-Za-zÀ-ÖØ-öø-ÿ\\u0600-\\u06FF\\s\\-]": [
+        {
+            "file": ".\\app\\schemas\\user.py",
+            "line": 18
+        },
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 63
+        }
+    ],
+    "auth/token": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 27
+        }
+    ],
+    "Authenticate user by email/password, handle lockout & failed attempts": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 33
+        }
+    ],
+    "Account temporarily locked due to failed login attempts": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 44
+        }
+    ],
+    "Generate JWT access token": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 61
+        }
+    ],
+    "settings.SECRET_KEY====": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 62
+        }
+    ],
+    "Refresh token if it is about to expire": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 76
+        }
+    ],
+    "Return current user info and refreshed token if needed": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 95
+        }
+    ],
+    "Could not validate credentials": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 98
+        }
+    ],
+    "Inactive user": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 117
+        }
+    ],
+    "Ensure user is superuser": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 124
+        }
+    ],
+    "Requires superuser": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 127
+        }
+    ],
+    "Decorator to enforce group-based permissions": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 133
+        }
+    ],
+    "Insufficient permissions": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 142
+        }
+    ],
+    "Password for user {user.id} reset by {by_user.id}": [
+        {
+            "file": ".\\app\\services\\crud\\auth_service.py",
+            "line": 159
+        }
+    ],
+    "Fetch single group by ID including resources and users": [
+        {
+            "file": ".\\app\\services\\crud\\group.py",
+            "line": 15
+        }
+    ],
+    "%{search}%": [
+        {
+            "file": ".\\app\\services\\crud\\group.py",
+            "line": 43
+        },
+        {
+            "file": ".\\app\\services\\crud\\group.py",
+            "line": 44
+        },
+        {
+            "file": ".\\app\\services\\crud\\setting.py",
+            "line": 35
+        },
+        {
+            "file": ".\\app\\services\\crud\\setting.py",
+            "line": 36
+        },
+        {
+            "file": ".\\app\\services\\crud\\setting.py",
+            "line": 37
+        },
+        {
+            "file": ".\\app\\services\\crud\\user.py",
+            "line": 50
+        },
+        {
+            "file": ".\\app\\services\\crud\\user.py",
+            "line": 51
+        }
+    ],
+    "Create new group with optional resources and users": [
+        {
+            "file": ".\\app\\services\\crud\\group.py",
+            "line": 72
+        }
+    ],
+    "Update existing group including resources and users": [
+        {
+            "file": ".\\app\\services\\crud\\group.py",
+            "line": 92
+        }
+    ],
+    "Delete a group": [
+        {
+            "file": ".\\app\\services\\crud\\group.py",
+            "line": 114
+        }
+    ],
+    "كلمة السر القديمة غير صحيحة": [
+        {
+            "file": ".\\app\\services\\crud\\user.py",
+            "line": 103
+        }
+    ],
+    "Retry decorator for async functions.": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 23
+        }
+    ],
+    "Retry {attempt+1}/{times} for {func.__name__} due to: {e}": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 33
+        }
+    ],
+    "export\\s+const\\s+(\\w+)\\s*=\\s*(.+)": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 47
+        }
+    ],
+    "\\n": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 50
+        },
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 50
+        }
+    ],
+    "True": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 51
+        }
+    ],
+    "False": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 51
+        }
+    ],
+    "None": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 51
+        }
+    ],
+    "(?:interface|type)\\s+(\\w+)\\s*=\\s*{([^}]+)}": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 58
+        }
+    ],
+    "Failed to extract meta from {file_path}:\\n{traceback.format_exc()}": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 73
+        }
+    ],
+    "import\\s+(\\w+).*from\\s+[\\": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 82
+        }
+    ],
+    "].+[\\": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 82
+        }
+    ],
+    "<([A-Z][A-Za-z0-9_]*)\\\\b": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 83
+        }
+    ],
+    "Failed to extract used components from {file_path}:\\n{traceback.format_exc()}": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 86
+        }
+    ],
+    "_type\", \"component": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 193
+        }
+    ],
+    "/{file_path.stem}": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 194
+        }
+    ],
+    "Cycle detected: {comp_name} -> {resource.name}": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 206
+        }
+    ],
+    "Error processing file {file_path}:\\n{traceback.format_exc()}": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 210
+        }
+    ],
+    "DB commit failed:\\n{traceback.format_exc()}": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 251
+        }
+    ],
+    "Deleted resource: {res.name} ({path_key})": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 280
+        }
+    ],
+    "Removed {len(to_delete)} resources": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 282
+        }
+    ],
+    "Frontend path not found: {frontend_path}": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 294
+        }
+    ],
+    ".html": [
+        {
+            "file": ".\\app\\services\\utils\\auto_resource.py",
+            "line": 359
+        }
+    ],
+    "Recursive masking للحقول الحساسة": [
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 13
+        }
+    ],
+    "*****": [
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 17
+        }
+    ],
+    "Async Logger Manager": [
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 24
+        }
+    ],
+    "{self.settings.LOG_FILE_NAME}{datetime.now().strftime(": [
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 32
+        }
+    ],
+    ")}.log": [
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 32
+        }
+    ],
+    "Logger not initialized": [
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 45
+        }
+    ],
+    "{k}={v}": [
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 50
+        }
+    ],
+    "{datetime.now().strftime(": [
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 52
+        }
+    ],
+    ")} | {level.upper():<7} | {msg}": [
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 52
+        }
+    ],
+    "| {extra}": [
+        {
+            "file": ".\\app\\services\\utils\\logger.py",
+            "line": 54
+        }
+    ],
+    "Redis initialized ({settings.REDIS_URL})": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 28
+        }
+    ],
+    "Async DB session opened": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 31
+        }
+    ],
+    "Redis init attempt {attempt}/{retries} failed: {e}": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 32
+        }
+    ],
+    "Redis connection closed": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 42
+        }
+    ],
+    "Request object required for rate limiting": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 67
+        }
+    ],
+    "Request object required": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 68
+        }
+    ],
+    "rate_limit:{key_func(request)}": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 71
+        }
+    ],
+    "X-Forwarded-For": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 73
+        }
+    ],
+    "rate_limit:{(request.headers.get(": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 73
+        }
+    ],
+    ") or request.client.host).split(": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 73
+        }
+    ],
+    ")[0].strip()}:{request.url.path}": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 73
+        }
+    ],
+    "Rate limit exceeded for {key}": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 86
+        }
+    ],
+    "Rate limit exceeded": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 89
+        }
+    ],
+    "Rate limit OK for {key} (attempt {attempts}/{limit})": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 91
+        }
+    ],
+    "Redis unavailable ({e}), allowing request: {key}": [
+        {
+            "file": ".\\app\\services\\utils\\rate_limiter.py",
+            "line": 94
+        }
+    ],
+    "تأكد من وجود مجموعة المديرين، وإن لم توجد، قم بإنشائها": [
+        {
+            "file": ".\\app\\services\\utils\\resources_manager.py",
+            "line": 20
+        }
+    ],
+    "Default admin group": [
+        {
+            "file": ".\\app\\services\\utils\\resources_manager.py",
+            "line": 28
+        }
+    ],
+    "إنشاء حساب superuser إذا لم يكن موجودًا": [
+        {
+            "file": ".\\app\\services\\utils\\resources_manager.py",
+            "line": 44
+        }
+    ],
+    "Super User": [
+        {
+            "file": ".\\app\\services\\utils\\resources_manager.py",
+            "line": 49
+        }
+    ],
+    "Resource must have at least": [
+        {
+            "file": ".\\app\\services\\utils\\resources_manager.py",
+            "line": 84
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 78
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 86
+        }
+    ],
+    "تحويل Settings إلى dict نظيف (بدون دوال وخصائص خاصة)": [
+        {
+            "file": ".\\app\\services\\utils\\setting_loader.py",
+            "line": 9
+        }
+    ],
+    "تحويل النص من DB إلى نفس نوع default": [
+        {
+            "file": ".\\app\\services\\utils\\setting_loader.py",
+            "line": 22
+        }
+    ],
+    "تحديد النوع المناسب لتخزينه في DB": [
+        {
+            "file": ".\\app\\services\\utils\\setting_loader.py",
+            "line": 37
+        }
+    ],
+    "تحميل الإعدادات من DB أو bootstrap من config.py": [
+        {
+            "file": ".\\app\\services\\utils\\setting_loader.py",
+            "line": 60
+        }
+    ],
+    "⚡ Bootstrapped defaults from config.py → DB": [
+        {
+            "file": ".\\app\\services\\utils\\setting_loader.py",
+            "line": 80
+        },
+        {
+            "file": ".\\app\\services\\utils\\setting_loader.py",
+            "line": 80
+        }
+    ],
+    "✅ Loaded settings from DB with type casting": [
+        {
+            "file": ".\\app\\services\\utils\\setting_loader.py",
+            "line": 111
+        },
+        {
+            "file": ".\\app\\services\\utils\\setting_loader.py",
+            "line": 111
+        }
+    ],
+    "❌ Failed to load settings: {e}": [
+        {
+            "file": ".\\app\\services\\utils\\setting_loader.py",
+            "line": 114
+        }
+    ],
+    "123456": [
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 16
+        }
+    ],
+    "12345678": [
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 16
+        }
+    ],
+    "abc123": [
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 16
+        }
+    ],
+    "111111": [
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 16
+        }
+    ],
+    "123123": [
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 16
+        }
+    ],
+    "[A-Z]": [
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 25
+        }
+    ],
+    "[a-z]": [
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 27
+        }
+    ],
+    "\\d": [
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 29
+        }
+    ],
+    "[!@#$%^&*(),.?\\": [
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 31
+        }
+    ],
+    "Password too weak or too common": [
+        {
+            "file": ".\\app\\services\\utils\\user_service.py",
+            "line": 41
+        }
+    ],
+    "res1": [
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 39
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 42
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 48
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 51
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 54
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 55
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 60
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 65
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 71
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 72
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 77
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 77
+        }
+    ],
+    "path1": [
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 39
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 43
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 48
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 60
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 66
+        }
+    ],
+    "dep1": [
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 48
+        }
+    ],
+    "dep2": [
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 51
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 55
+        }
+    ],
+    "p1": [
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 71
+        }
+    ],
+    "res2": [
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 71
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 72
+        },
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 77
+        }
+    ],
+    "p2": [
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 72
+        }
+    ],
+    "Cycle detected: {": [
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 78
+        }
+    ],
+    ".join(cycle)}": [
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 78
+        }
+    ],
+    "Cycle detected": [
+        {
+            "file": ".\\test\\test_auto_resources.py",
+            "line": 80
+        }
+    ],
+    "SELECT 1": [
+        {
+            "file": ".\\test\\test_db_connection.py",
+            "line": 13
+        },
+        {
+            "file": ".\\test\\test_db_connection.py",
+            "line": 13
+        }
+    ],
+    "Redis client not initialized": [
+        {
+            "file": ".\\test\\test_redis.py",
+            "line": 12
+        }
+    ],
+    "Redis ping failed": [
+        {
+            "file": ".\\test\\test_redis.py",
+            "line": 16
+        }
+    ],
+    "Redis healthcheck failed: {e}": [
+        {
+            "file": ".\\test\\test_redis.py",
+            "line": 18
+        }
+    ],
+    "تهيئة SQLite in-memory لكل اختبار": [
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 11
+        }
+    ],
+    "sqlite:///:memory:": [
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 12
+        }
+    ],
+    "Navbar": [
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 25
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 29
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 38
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 49
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 60
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 66
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 70
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 84
+        }
+    ],
+    "Home": [
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 42
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 53
+        }
+    ],
+    "/home": [
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 42
+        }
+    ],
+    "About": [
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 43
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 54
+        }
+    ],
+    "/about": [
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 43
+        }
+    ],
+    "/old": [
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 60
+        }
+    ],
+    "/new": [
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 66
+        },
+        {
+            "file": ".\\test\\test_resource_model.py",
+            "line": 71
+        }
+    ],
+    "StrongPass1!": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 7
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 15
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 16
+        }
+    ],
+    "NoSpecial123": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 9
+        }
+    ],
+    "nocapital1!": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 10
+        }
+    ],
+    "NOLOWER1!": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 11
+        }
+    ],
+    "Test User": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 14
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 20
+        }
+    ],
+    "user@example.com": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 14
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 20
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 31
+        }
+    ],
+    "WrongPass!": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 17
+        }
+    ],
+    "Password too common": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 21
+        }
+    ],
+    "valid@example.com": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 26
+        }
+    ],
+    "invalid-email": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 27
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 56
+        }
+    ],
+    "USER@Example.COM": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 30
+        }
+    ],
+    "<b>John Doe</b>": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 35
+        }
+    ],
+    "John Doe": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 36
+        }
+    ],
+    "Test@User$%^&": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 39
+        }
+    ],
+    "TestUser": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 40
+        }
+    ],
+    "Ali Ahmed": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 44
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 46
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 56
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 61
+        }
+    ],
+    "ali@example.com": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 44
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 47
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 51
+        },
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 61
+        }
+    ],
+    "Al": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 51
+        }
+    ],
+    "Full name too short": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 52
+        }
+    ],
+    "Invalid email format": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 57
+        }
+    ],
+    "Invalid language code": [
+        {
+            "file": ".\\test\\test_user_model.py",
+            "line": 62
+        }
+    ]
+}

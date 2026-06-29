@@ -1,0 +1,86 @@
+[
+  {
+    "name": "DashboardPage",
+    "path": "",
+    "resource_order": 0,
+    "types": [
+      "page"
+    ],
+    "is_active": true,
+    "is_public": true,
+    "actions": [],
+    "groups": [],
+    "parent": null,
+    "components": []
+  },
+  {
+    "name": "Header",
+    "path": "",
+    "resource_order": 0,
+    "types": [
+      "component"
+    ],
+    "is_active": true,
+    "is_public": true,
+    "actions": [],
+    "groups": [],
+    "parent": null,
+    "components": []
+  },
+  {
+    "name": "MainWidget",
+    "path": "",
+    "resource_order": 0,
+    "types": [
+      "component"
+    ],
+    "is_active": true,
+    "is_public": false,
+    "actions": [],
+    "groups": [],
+    "parent": null,
+    "components": []
+  },
+  {
+    "name": "InlineChart",
+    "path": "",
+    "resource_order": 0,
+    "types": [
+      "component"
+    ],
+    "is_active": true,
+    "is_public": false,
+    "actions": [],
+    "groups": [],
+    "parent": null,
+    "components": []
+  },
+  {
+    "name": "InlineStats",
+    "path": "",
+    "resource_order": 0,
+    "types": [
+      "component"
+    ],
+    "is_active": true,
+    "is_public": false,
+    "actions": [],
+    "groups": [],
+    "parent": null,
+    "components": []
+  },
+  {
+    "name": "Footer",
+    "path": "",
+    "resource_order": 0,
+    "types": [
+      "component"
+    ],
+    "is_active": true,
+    "is_public": true,
+    "actions": [],
+    "groups": [],
+    "parent": null,
+    "components": []
+  }
+]

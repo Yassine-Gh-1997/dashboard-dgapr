@@ -1,0 +1,16 @@
+Redis initialized (redis://localhost:6379/0)
+Redis initialized (redis://localhost:6379/0)
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+Start Watch
+ResourceSyncWatcher started in background
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+Start Watch
+ResourceSyncWatcher started in background
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)

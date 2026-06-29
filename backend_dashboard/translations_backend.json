@@ -1,0 +1,837 @@
+{
+  "بيئات التطبيق": {
+    "locations": [
+      "./app\\config.py:10"
+    ]
+  },
+  "admin@example.com": {
+    "locations": [
+      "./app\\config.py:40",
+      "./app\\main.py:79",
+      "./app\\services\\utils\\resources_manager.py:41"
+    ]
+  },
+  "%d-%m-%Y %H:%M:%S": {
+    "locations": [
+      "./app\\config.py:57"
+    ]
+  },
+  "password,secret,token,api_key,key,ssn": {
+    "locations": [
+      "./app\\config.py:58"
+    ]
+  },
+  "Judicial Dashboard": {
+    "locations": [
+      "./app\\config.py:62"
+    ]
+  },
+  "URL جاهز للاتصال بقاعدة البيانات AsyncPG": {
+    "locations": [
+      "./app\\config.py:70"
+    ]
+  },
+  "تفعيل وضع التطوير تلقائيًا حسب البيئة": {
+    "locations": [
+      "./app\\config.py:79"
+    ]
+  },
+  "مدة انتهاء صلاحية الـ JWT": {
+    "locations": [
+      "./app\\config.py:84"
+    ]
+  },
+  "مدة قفل الحساب بعد تجاوز المحاولات المسموحة": {
+    "locations": [
+      "./app\\config.py:89"
+    ]
+  },
+  "إنشاء كائن Redis Async جاهز للاستخدام": {
+    "locations": [
+      "./app\\config.py:94"
+    ]
+  },
+  "تحميل Settings مرة واحدة فقط لتقليل الاستدعاءات المتكررة": {
+    "locations": [
+      "./app\\config.py:108"
+    ]
+  },
+  "نسخة Async للوصول إلى الإعدادات في FastAPI": {
+    "locations": [
+      "./app\\config.py:113"
+    ]
+  },
+  "Async SQLAlchemy Engine and Session configured successfully": {
+    "locations": [
+      "./app\\database.py:35"
+    ]
+  },
+  "Backend Dashboard API": {
+    "locations": [
+      "./app\\main.py:23"
+    ]
+  },
+  "Database tables created successfully": {
+    "locations": [
+      "./app\\main.py:58"
+    ]
+  },
+  "DB initialization failed: {e}": {
+    "locations": [
+      "./app\\main.py:60"
+    ]
+  },
+  "Application startup completed successfully": {
+    "locations": [
+      "./app\\main.py:98"
+    ]
+  },
+  "Application shutdown complete": {
+    "locations": [
+      "./app\\main.py:104"
+    ]
+  },
+  "مزامنة الجداول مع الصلاحيات للمجموعتين الرئيسيتين.": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:22"
+    ]
+  },
+  "📌 تم إنشاء صلاحيات ADMIN (CRUD) للجدول: {table_name}": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:49"
+    ]
+  },
+  "✅ ربط جدول {table_name} بمجموعة groups_admin": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:54"
+    ]
+  },
+  "📌 تم إنشاء صلاحيات USER (Read-Only) للجدول: {table_name}": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:75"
+    ]
+  },
+  "✅ ربط جدول {table_name} بمجموعة groups_users": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:80"
+    ]
+  },
+  "🔧 تم إنشاء مجموعة groups_admin": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:100"
+    ]
+  },
+  "🔧 تم إنشاء مجموعة groups_users": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:108"
+    ]
+  },
+  "superuser@example.com": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:119"
+    ]
+  },
+  "👑 تم إنشاء Superuser وربطه بـ groups_admin": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:126"
+    ]
+  },
+  "initial_data/groups.json": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:129"
+    ]
+  },
+  "يعمل تلقائيًا عند بداية أي Session جديدة.": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:170"
+    ]
+  },
+  "⚠️ فشل مزامنة الصلاحيات: {e}": {
+    "locations": [
+      "./app\\initial_data\\init_groups.py:174"
+    ]
+  },
+  "all, delete-orphan": {
+    "locations": [
+      "./app\\models\\resource.py:25"
+    ]
+  },
+  ", types=": {
+    "locations": [
+      "./app\\models\\resource.py:29"
+    ]
+  },
+  ", email=": {
+    "locations": [
+      "./app\\models\\user.py:43"
+    ]
+  },
+  ", language=": {
+    "locations": [
+      "./app\\models\\user.py:43"
+    ]
+  },
+  "Invalid email or password": {
+    "locations": [
+      "./app\\routers\\auth_router.py:37"
+    ]
+  },
+  "WWW-Authenticate": {
+    "locations": [
+      "./app\\routers\\auth_router.py:38",
+      "./app\\services\\crud\\auth_service.py:99"
+    ]
+  },
+  "=== EXCEPTION in /auth/token ===": {
+    "locations": [
+      "./app\\routers\\auth_router.py:53"
+    ]
+  },
+  "User not found": {
+    "locations": [
+      "./app\\routers\\auth_router.py:72",
+      "./app\\routers\\user.py:57",
+      "./app\\routers\\user.py:67",
+      "./app\\routers\\user.py:78",
+      "./app\\routers\\user.py:91"
+    ]
+  },
+  "Password reset for user {user.id}": {
+    "locations": [
+      "./app\\routers\\auth_router.py:75"
+    ]
+  },
+  "Dashboard Page": {
+    "locations": [
+      "./app\\routers\\dashboard.py:10"
+    ]
+  },
+  "Dashboard Content": {
+    "locations": [
+      "./app\\routers\\dashboard.py:12"
+    ]
+  },
+  "Export Button": {
+    "locations": [
+      "./app\\routers\\dashboard.py:15"
+    ]
+  },
+  "Data Exported": {
+    "locations": [
+      "./app\\routers\\dashboard.py:17"
+    ]
+  },
+  "Number of items to skip": {
+    "locations": [
+      "./app\\routers\\group.py:16"
+    ]
+  },
+  "Number of items to return": {
+    "locations": [
+      "./app\\routers\\group.py:17"
+    ]
+  },
+  "Search in name or description": {
+    "locations": [
+      "./app\\routers\\group.py:18"
+    ]
+  },
+  "Filter by resource ID": {
+    "locations": [
+      "./app\\routers\\group.py:19"
+    ]
+  },
+  "Filter by user ID": {
+    "locations": [
+      "./app\\routers\\group.py:20"
+    ]
+  },
+  "Field to sort by": {
+    "locations": [
+      "./app\\routers\\group.py:21"
+    ]
+  },
+  "Sort order: asc or desc": {
+    "locations": [
+      "./app\\routers\\group.py:22"
+    ]
+  },
+  "Group not found": {
+    "locations": [
+      "./app\\routers\\group.py:40",
+      "./app\\routers\\group.py:62",
+      "./app\\routers\\group.py:74"
+    ]
+  },
+  "Group deleted successfully": {
+    "locations": [
+      "./app\\routers\\group.py:76"
+    ]
+  },
+  "Search key/value/description": {
+    "locations": [
+      "./app\\routers\\setting.py:24"
+    ]
+  },
+  "Filter by key": {
+    "locations": [
+      "./app\\routers\\setting.py:25"
+    ]
+  },
+  "Filter by type": {
+    "locations": [
+      "./app\\routers\\setting.py:26"
+    ]
+  },
+  "Setting not found": {
+    "locations": [
+      "./app\\routers\\setting.py:47",
+      "./app\\routers\\setting.py:71",
+      "./app\\routers\\setting.py:84"
+    ]
+  },
+  "Setting deleted successfully": {
+    "locations": [
+      "./app\\routers\\setting.py:86"
+    ]
+  },
+  "Users-ERP": {
+    "locations": [
+      "./app\\routers\\user.py:19"
+    ]
+  },
+  "User created by {current_user.id}: {user.id}": {
+    "locations": [
+      "./app\\routers\\user.py:34"
+    ]
+  },
+  "User updated by {current_user.id}: {user.id}": {
+    "locations": [
+      "./app\\routers\\user.py:69"
+    ]
+  },
+  "User deleted by {current_user.id}: {user.id}": {
+    "locations": [
+      "./app\\routers\\user.py:80"
+    ]
+  },
+  "Not enough permissions": {
+    "locations": [
+      "./app\\routers\\user.py:94"
+    ]
+  },
+  "Account locked until {user.locked_until}": {
+    "locations": [
+      "./app\\routers\\user.py:97"
+    ]
+  },
+  "New password cannot be the same as the old one": {
+    "locations": [
+      "./app\\routers\\user.py:100"
+    ]
+  },
+  "Password changed for user {user.id} by {current_user.id}": {
+    "locations": [
+      "./app\\routers\\user.py:108"
+    ]
+  },
+  "User account locked: {user.id}": {
+    "locations": [
+      "./app\\routers\\user.py:115"
+    ]
+  },
+  "Unique key of the setting": {
+    "locations": [
+      "./app\\schemas\\setting.py:8",
+      "./app\\schemas\\setting.py:41"
+    ]
+  },
+  "Value of the setting": {
+    "locations": [
+      "./app\\schemas\\setting.py:9",
+      "./app\\schemas\\setting.py:42"
+    ]
+  },
+  "Data type of the setting, e.g., string, int, bool": {
+    "locations": [
+      "./app\\schemas\\setting.py:10"
+    ]
+  },
+  "Optional description of the setting": {
+    "locations": [
+      "./app\\schemas\\setting.py:11"
+    ]
+  },
+  "New value for the setting": {
+    "locations": [
+      "./app\\schemas\\setting.py:21"
+    ]
+  },
+  "New type if updating": {
+    "locations": [
+      "./app\\schemas\\setting.py:22"
+    ]
+  },
+  "New description if updating": {
+    "locations": [
+      "./app\\schemas\\setting.py:23"
+    ]
+  },
+  "Unique ID of the setting in DB": {
+    "locations": [
+      "./app\\schemas\\setting.py:28"
+    ]
+  },
+  "Data type": {
+    "locations": [
+      "./app\\schemas\\setting.py:43"
+    ]
+  },
+  "Optional description": {
+    "locations": [
+      "./app\\schemas\\setting.py:44"
+    ]
+  },
+  "List of settings to insert or update": {
+    "locations": [
+      "./app\\schemas\\setting.py:48"
+    ]
+  },
+  "auth/token": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:27"
+    ]
+  },
+  "Authenticate user by email/password, handle lockout & failed attempts": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:33"
+    ]
+  },
+  "Account temporarily locked due to failed login attempts": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:44"
+    ]
+  },
+  "Generate JWT access token": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:61"
+    ]
+  },
+  "Refresh token if it is about to expire": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:76"
+    ]
+  },
+  "Return current user info and refreshed token if needed": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:95"
+    ]
+  },
+  "Could not validate credentials": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:98"
+    ]
+  },
+  "Inactive user": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:117"
+    ]
+  },
+  "Ensure user is superuser": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:124"
+    ]
+  },
+  "Requires superuser": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:127"
+    ]
+  },
+  "Decorator to enforce group-based permissions": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:133"
+    ]
+  },
+  "Insufficient permissions": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:142"
+    ]
+  },
+  "Reset a user": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:153"
+    ]
+  },
+  "Password for user {user.id} reset by {by_user.id}": {
+    "locations": [
+      "./app\\services\\crud\\auth_service.py:159"
+    ]
+  },
+  "Fetch single group by ID including resources and users": {
+    "locations": [
+      "./app\\services\\crud\\group.py:15"
+    ]
+  },
+  "%{search}%": {
+    "locations": [
+      "./app\\services\\crud\\group.py:43",
+      "./app\\services\\crud\\group.py:44",
+      "./app\\services\\crud\\setting.py:35",
+      "./app\\services\\crud\\setting.py:36",
+      "./app\\services\\crud\\setting.py:37",
+      "./app\\services\\crud\\user.py:50",
+      "./app\\services\\crud\\user.py:51"
+    ]
+  },
+  "Create new group with optional resources and users": {
+    "locations": [
+      "./app\\services\\crud\\group.py:72"
+    ]
+  },
+  "Update existing group including resources and users": {
+    "locations": [
+      "./app\\services\\crud\\group.py:92"
+    ]
+  },
+  "Delete a group": {
+    "locations": [
+      "./app\\services\\crud\\group.py:114"
+    ]
+  },
+  "كلمة السر القديمة غير صحيحة": {
+    "locations": [
+      "./app\\services\\crud\\user.py:103"
+    ]
+  },
+  "Retry decorator for async functions.": {
+    "locations": [
+      "./app\\services\\utils\\auto_resource.py:23"
+    ]
+  },
+  "Retry {attempt+1}/{times} for {func.__name__} due to: {e}": {
+    "locations": [
+      "./app\\services\\utils\\auto_resource.py:33"
+    ]
+  },
+  "_type\", \"component": {
+    "locations": [
+      "./app\\services\\utils\\auto_resource.py:193"
+    ]
+  },
+  "Cycle detected: {comp_name} -> {resource.name}": {
+    "locations": [
+      "./app\\services\\utils\\auto_resource.py:206"
+    ]
+  },
+  "Deleted resource: {res.name} ({path_key})": {
+    "locations": [
+      "./app\\services\\utils\\auto_resource.py:280"
+    ]
+  },
+  "Removed {len(to_delete)} resources": {
+    "locations": [
+      "./app\\services\\utils\\auto_resource.py:282"
+    ]
+  },
+  "Frontend path not found: {frontend_path}": {
+    "locations": [
+      "./app\\services\\utils\\auto_resource.py:294"
+    ]
+  },
+  "Recursive masking للحقول الحساسة": {
+    "locations": [
+      "./app\\services\\utils\\logger.py:13"
+    ]
+  },
+  ")}.log": {
+    "locations": [
+      "./app\\services\\utils\\logger.py:32"
+    ]
+  },
+  "{datetime.now().strftime(": {
+    "locations": [
+      "./app\\services\\utils\\logger.py:52"
+    ]
+  },
+  ")} | {level.upper():<7} | {msg}": {
+    "locations": [
+      "./app\\services\\utils\\logger.py:52"
+    ]
+  },
+  " | {extra}": {
+    "locations": [
+      "./app\\services\\utils\\logger.py:54"
+    ]
+  },
+  "Async DB session opened": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:31"
+    ]
+  },
+  "Redis init attempt {attempt}/{retries} failed: {e}": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:32"
+    ]
+  },
+  "Redis connection closed": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:42"
+    ]
+  },
+  "Request object required for rate limiting": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:67"
+    ]
+  },
+  "Request object required": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:68"
+    ]
+  },
+  "rate_limit:{key_func(request)}": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:71"
+    ]
+  },
+  "rate_limit:{(request.headers.get(": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:73"
+    ]
+  },
+  ") or request.client.host).split(": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:73"
+    ]
+  },
+  "Rate limit exceeded for {key}": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:86"
+    ]
+  },
+  "Rate limit exceeded": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:89"
+    ]
+  },
+  "Rate limit OK for {key} (attempt {attempts}/{limit})": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:91"
+    ]
+  },
+  "Redis unavailable ({e}), allowing request: {key}": {
+    "locations": [
+      "./app\\services\\utils\\rate_limiter.py:94"
+    ]
+  },
+  "تأكد من وجود مجموعة المديرين، وإن لم توجد، قم بإنشائها": {
+    "locations": [
+      "./app\\services\\utils\\resources_manager.py:20"
+    ]
+  },
+  "Default admin group": {
+    "locations": [
+      "./app\\services\\utils\\resources_manager.py:28"
+    ]
+  },
+  "إنشاء حساب superuser إذا لم يكن موجودًا": {
+    "locations": [
+      "./app\\services\\utils\\resources_manager.py:44"
+    ]
+  },
+  "Super User": {
+    "locations": [
+      "./app\\services\\utils\\resources_manager.py:49"
+    ]
+  },
+  "Resource must have at least ": {
+    "locations": [
+      "./app\\services\\utils\\resources_manager.py:84",
+      "./test\\test_resource_model.py:78",
+      "./test\\test_resource_model.py:86"
+    ]
+  },
+  " and ": {
+    "locations": [
+      "./app\\services\\utils\\resources_manager.py:84",
+      "./test\\test_resource_model.py:78",
+      "./test\\test_resource_model.py:86"
+    ]
+  },
+  "تحويل Settings إلى dict نظيف (بدون دوال وخصائص خاصة)": {
+    "locations": [
+      "./app\\services\\utils\\setting_loader.py:9"
+    ]
+  },
+  "تحويل النص من DB إلى نفس نوع default": {
+    "locations": [
+      "./app\\services\\utils\\setting_loader.py:22"
+    ]
+  },
+  "تحديد النوع المناسب لتخزينه في DB": {
+    "locations": [
+      "./app\\services\\utils\\setting_loader.py:37"
+    ]
+  },
+  "تحميل الإعدادات من DB أو bootstrap من config.py": {
+    "locations": [
+      "./app\\services\\utils\\setting_loader.py:60"
+    ]
+  },
+  "⚡ Bootstrapped defaults from config.py → DB": {
+    "locations": [
+      "./app\\services\\utils\\setting_loader.py:80"
+    ]
+  },
+  "✅ Loaded settings from DB with type casting": {
+    "locations": [
+      "./app\\services\\utils\\setting_loader.py:111"
+    ]
+  },
+  "❌ Failed to load settings: {e}": {
+    "locations": [
+      "./app\\services\\utils\\setting_loader.py:114"
+    ]
+  },
+  "Password too weak or too common": {
+    "locations": [
+      "./app\\services\\utils\\user_service.py:41"
+    ]
+  },
+  "Cycle detected: {": {
+    "locations": [
+      "./test\\test_auto_resources.py:78"
+    ]
+  },
+  "Cycle detected": {
+    "locations": [
+      "./test\\test_auto_resources.py:80"
+    ]
+  },
+  "SELECT 1": {
+    "locations": [
+      "./test\\test_db_connection.py:13"
+    ]
+  },
+  "DB healthcheck failed: {e}": {
+    "locations": [
+      "./test\\test_db_connection.py:17"
+    ]
+  },
+  "Redis client not initialized": {
+    "locations": [
+      "./test\\test_redis.py:12"
+    ]
+  },
+  "Redis ping failed": {
+    "locations": [
+      "./test\\test_redis.py:16"
+    ]
+  },
+  "Redis healthcheck failed: {e}": {
+    "locations": [
+      "./test\\test_redis.py:18"
+    ]
+  },
+  "تهيئة SQLite in-memory لكل اختبار": {
+    "locations": [
+      "./test\\test_resource_model.py:11"
+    ]
+  },
+  "StrongPass1!": {
+    "locations": [
+      "./test\\test_user_model.py:7",
+      "./test\\test_user_model.py:15",
+      "./test\\test_user_model.py:16"
+    ]
+  },
+  "nocapital1!": {
+    "locations": [
+      "./test\\test_user_model.py:10"
+    ]
+  },
+  "NOLOWER1!": {
+    "locations": [
+      "./test\\test_user_model.py:11"
+    ]
+  },
+  "Test User": {
+    "locations": [
+      "./test\\test_user_model.py:14",
+      "./test\\test_user_model.py:20"
+    ]
+  },
+  "user@example.com": {
+    "locations": [
+      "./test\\test_user_model.py:14",
+      "./test\\test_user_model.py:20",
+      "./test\\test_user_model.py:31"
+    ]
+  },
+  "WrongPass!": {
+    "locations": [
+      "./test\\test_user_model.py:17"
+    ]
+  },
+  "Password too common": {
+    "locations": [
+      "./test\\test_user_model.py:21"
+    ]
+  },
+  "valid@example.com": {
+    "locations": [
+      "./test\\test_user_model.py:26"
+    ]
+  },
+  "invalid-email": {
+    "locations": [
+      "./test\\test_user_model.py:27",
+      "./test\\test_user_model.py:56"
+    ]
+  },
+  "  USER@Example.COM  ": {
+    "locations": [
+      "./test\\test_user_model.py:30"
+    ]
+  },
+  "<b>John Doe</b>": {
+    "locations": [
+      "./test\\test_user_model.py:35"
+    ]
+  },
+  "John Doe": {
+    "locations": [
+      "./test\\test_user_model.py:36"
+    ]
+  },
+  "Ali Ahmed": {
+    "locations": [
+      "./test\\test_user_model.py:44",
+      "./test\\test_user_model.py:46",
+      "./test\\test_user_model.py:56",
+      "./test\\test_user_model.py:61"
+    ]
+  },
+  "ali@example.com": {
+    "locations": [
+      "./test\\test_user_model.py:44",
+      "./test\\test_user_model.py:47",
+      "./test\\test_user_model.py:51",
+      "./test\\test_user_model.py:61"
+    ]
+  },
+  "Full name too short": {
+    "locations": [
+      "./test\\test_user_model.py:52"
+    ]
+  },
+  "Invalid email format": {
+    "locations": [
+      "./test\\test_user_model.py:57"
+    ]
+  },
+  "Invalid language code": {
+    "locations": [
+      "./test\\test_user_model.py:62"
+    ]
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "resources": [
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440000",
+      "name": "HomePage10",
+      "types": "page",
+      "path": "/",
+      "is_public": true,
+      "resource_order": 0,
+      "groups": ["Admins"],
+      "components": [
+        "550e8400-e29b-41d4-a716-446655440001",
+        "550e8400-e29b-41d4-a716-446655440002"
+      ]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440001",
+      "name": "HeroSection",
+      "types": "component",
+      "is_public": true,
+      "resource_order": 1,
+      "groups": ["Admins", "Guests"]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440002",
+      "name": "FeaturedProducts",
+      "types": "component",
+      "is_public": true,
+      "resource_order": 2,
+      "groups": ["Admins"],
+      "components": [
+        "550e8400-e29b-41d4-a716-446655440004"
+      ]
+    },
+
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440006",
+      "name": "AboutPage",
+      "types": "page",
+      "path": "/about",
+      "is_public": true,
+      "resource_order": 0,
+      "groups": ["Admins"],
+      "components": [
+        "550e8400-e29b-41d4-a716-446655440007",
+        "550e8400-e29b-41d4-a716-446655440008",
+        "550e8400-e29b-41d4-a716-446655440019"
+      ]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440007",
+      "name": "AboutHero",
+      "types": "component",
+      "is_public": true,
+      "resource_order": 1,
+      "groups": ["Guests"]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440008",
+      "name": "TeamSection",
+      "types": "component",
+      "is_public": true,
+      "resource_order": 2,
+      "groups": ["Admins"],
+      "components": [
+        "550e8400-e29b-41d4-a716-446655440009"
+      ]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440009",
+      "name": "TeamMemberCard",
+      "types": "component",
+      "is_public": true,
+      "resource_order": 1,
+      "groups": ["Guests"]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440011",
+      "name": "ProductsPage",
+      "types": "page",
+      "path": "/products",
+      "is_public": true,
+      "resource_order": 0,
+      "groups": ["Admins"],
+      "components": [
+        "550e8400-e29b-41d4-a716-446655440012",
+        "550e8400-e29b-41d4-a716-446655440019"
+      ]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440012",
+      "name": "ProductList",
+      "types": "component",
+      "is_public": true,
+      "resource_order": 1,
+      "groups": ["Guests"],
+      "components": [
+        "550e8400-e29b-41d4-a716-446655440014"
+      ]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440014",
+      "name": "ProductFilter",
+      "types": "component",
+      "is_public": true,
+      "resource_order": 2,
+      "groups": ["Admins"]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440016",
+      "name": "ContactPage",
+      "types": "page",
+      "path": "/contact",
+      "is_public": true,
+      "resource_order": 0,
+      "groups": ["Admins"],
+      "components": [
+        "550e8400-e29b-41d4-a716-446655440017",
+        "550e8400-e29b-41d4-a716-446655440018",
+        "550e8400-e29b-41d4-a716-446655440019"
+      ]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440017",
+      "name": "ContactForm",
+      "types": "component",
+      "is_public": true,
+      "resource_order": 1,
+      "groups": ["Guests"]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440018",
+      "name": "MapSection",
+      "types": "component",
+      "is_public": true,
+      "resource_order": 2,
+      "groups": ["Admins"]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440019",
+      "name": "Footer",
+      "types": "sharedComponent",
+      "is_public": true,
+      "resource_order": 0,
+      "groups": ["Admins", "Guests"]
+    },
+    {
+      "uuid": "550e8400-e29b-41d4-a716-446655440020",
+      "name": "Navbar",
+      "types": "sharedComponent",
+      "is_public": true,
+      "resource_order": 0,
+      "groups": ["Admins", "Guests"]
+    }
+  ],
+  "groups": [
+    {
+      "name": "Admins",
+      "description": "Admin users with full access"
+    },
+    {
+      "name": "Guests",
+      "description": "Guest users with read-only access"
+    }
+  ]
+}

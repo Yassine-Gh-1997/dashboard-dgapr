@@ -1,0 +1,19 @@
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Weak password attempt for user admin@example.com
+Weak password attempt for user admin@example.com
+Password changed successfully for user admin@example.com
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)

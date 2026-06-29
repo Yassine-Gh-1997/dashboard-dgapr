@@ -1,0 +1,52 @@
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Query updated by 2: 6
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis init attempt 1/3 failed: 
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis init attempt 1/3 failed: 
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Database created by 2: 3
+Database updated by 2: 3
+Database deleted by 2: 3

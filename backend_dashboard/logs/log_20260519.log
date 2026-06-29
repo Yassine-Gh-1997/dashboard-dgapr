@@ -1,0 +1,5 @@
+Redis init attempt 1/3 failed: 
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch

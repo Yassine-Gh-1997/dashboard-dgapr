@@ -1,0 +1,40 @@
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Failed login attempt 1 for user admin@example.com
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Failed login attempt 2 for user admin@example.com
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 3/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 4/5)
+Query created by 1: 7
+Query updated by 1: 7
+Query created by 1: 8
+Query created by 1: 9
+Query created by 1: 10
+Query created by 1: 11
+Query created by 1: 12
+Query created by 1: 13
+Query created by 1: 14
+Query created by 1: 15
+Query created by 1: 16
+Query created by 1: 17
+Query created by 1: 18
+Query created by 1: 19
+Query created by 1: 20
+Query created by 1: 21
+Query created by 1: 22
+Query created by 1: 23
+Query created by 1: 24
+Query created by 1: 25

@@ -1,0 +1,48 @@
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 3/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 4/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 3/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 4/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 5/5)
+Rate limit exceeded for rate_limit:127.0.0.1:/auth/token
+Redis unavailable (429: {'error': 'Rate limit exceeded', 'retry_after': 60}), allowing request: rate_limit:127.0.0.1:/auth/token
+Rate limit exceeded for rate_limit:127.0.0.1:/auth/token
+Redis unavailable (429: {'error': 'Rate limit exceeded', 'retry_after': 60}), allowing request: rate_limit:127.0.0.1:/auth/token
+Rate limit exceeded for rate_limit:127.0.0.1:/auth/token
+Redis unavailable (429: {'error': 'Rate limit exceeded', 'retry_after': 60}), allowing request: rate_limit:127.0.0.1:/auth/token
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+User updated by 10: 8
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 3/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 4/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/refresh (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 5/5)
+Rate limit exceeded for rate_limit:127.0.0.1:/auth/token
+Redis unavailable (429: {'error': 'Rate limit exceeded', 'retry_after': 60}), allowing request: rate_limit:127.0.0.1:/auth/token
+Rate limit OK for rate_limit:127.0.0.1:/auth/refresh (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/refresh (attempt 1/5)

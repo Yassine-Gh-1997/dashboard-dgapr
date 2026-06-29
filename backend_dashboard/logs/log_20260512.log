@@ -1,0 +1,107 @@
+Redis init attempt 1/3 failed: 
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Weak password attempt for user admin@example.com
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Weak password attempt for user admin@example.com
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Weak password attempt for user admin@example.com
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Weak password attempt for user admin@example.com
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Weak password attempt for user admin@example.com
+Weak password attempt for user admin@example.com
+Weak password attempt for user admin@example.com
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Password changed successfully for user admin@example.com
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+User created by 1: 3
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Password changed successfully for user yassine@exemple.com
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 3/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 4/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+User deleted by 1: 3
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+Start Watch
+ResourceSyncWatcher started in background
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Redis initialized (redis://localhost:6379/0)
+Database tables created successfully
+ResourceSyncWatcher started in background
+Start Watch
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 1/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 2/5)
+Failed login attempt 1 for user admin@example.com
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 3/5)
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 4/5)
+Failed login attempt 2 for user admin@example.com
+Rate limit OK for rate_limit:127.0.0.1:/auth/token (attempt 5/5)
+Rate limit exceeded for rate_limit:127.0.0.1:/auth/token
+Redis unavailable (429: {'error': 'Rate limit exceeded', 'retry_after': 60}), allowing request: rate_limit:127.0.0.1:/auth/token
+Failed login attempt 3 for user admin@example.com
+Rate limit exceeded for rate_limit:127.0.0.1:/auth/token
+Redis unavailable (429: {'error': 'Rate limit exceeded', 'retry_after': 60}), allowing request: rate_limit:127.0.0.1:/auth/token
+Rate limit exceeded for rate_limit:127.0.0.1:/auth/token
+Redis unavailable (429: {'error': 'Rate limit exceeded', 'retry_after': 60}), allowing request: rate_limit:127.0.0.1:/auth/token
+Database updated by 2: 1
+Query updated by 2: 1
+Query updated by 2: 1
+Query deleted by 2: 1
+Query created by 2: 6
